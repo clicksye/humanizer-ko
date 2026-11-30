@@ -1,0 +1,13 @@
+{
+  "name": "humanizer-ko",
+  "description": "Remove AI writing tells from Korean text: translationese, stock words, repeated endings, connector chains, chatbot residue. 한국어 글의 AI 티를 걷어내는 스킬.",
+  "version": "0.1.0",
+  "author": {
+    "name": "clicksye",
+    "url": "https://github.com/clicksye"
+  },
+  "homepage": "https://github.com/clicksye/humanizer-ko",
+  "repository": "https://github.com/clicksye/humanizer-ko",
+  "license": "MIT",
+  "keywords": ["korean", "writing", "editing", "humanize", "한국어", "글쓰기", "번역투"]
+}
