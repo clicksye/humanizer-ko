@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "humanizer-ko",
+  "owner": {
+    "name": "clicksye",
+    "url": "https://github.com/clicksye"
+  },
+  "description": "Install humanizer-ko as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "humanizer-ko",
+      "source": "./",
+      "description": "한국어 글의 AI 티를 걷어내는 스킬. Remove AI writing tells from Korean text.",
+      "license": "MIT",
+      "keywords": ["korean", "writing", "editing", "humanize", "한국어", "번역투"]
+    }
+  ]
+}
